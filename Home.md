@@ -1,1 +1,18 @@
 狼组知识库：https://wiki.wgpsec.org/
+墨者学院：https://www.mozhe.cn/
+蓝桥云课：https://www.lanqiao.cn/
+合天网络实验室：https://www.hetianlab.com/
+学习路线参考：https://github.com/CHYbeta/Web-Security-Learning
+Kali Linux Tools中文说明书：https://www.shentoushi.top/kali-tools/tools_zh.html
+SQL注入知识库：https://websec.ca/kb/sql_injection
+Nmap中文手册：http://www.nmap.com.cn/
+
+
+
+过期
+信安之路：https://mp.weixin.qq.com/s/Kp7X0Fac-wfWTqeXJG8Jxw
+
+
+
+不确定
+信息安全知识库：https://vipread.com/index
