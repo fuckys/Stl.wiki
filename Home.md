@@ -5,6 +5,7 @@
 * Kali Linux Tools中文说明书：https://www.shentoushi.top/kali-tools/tools_zh.html
 * SQL注入知识库：https://websec.ca/kb/sql_injection
 * Nmap中文手册：http://www.nmap.com.cn/
+* 安全学习笔记：https://websec.readthedocs.io/zh/latest/index.html
 
 
 
@@ -16,6 +17,8 @@
 * 学习路线参考：https://github.com/CHYbeta/Web-Security-Learning
 * 工具清单：https://github.com/shmilylty/awesome-hacking
 * 红日安全实验室：https://redbu1l.github.io/index.html
+* 安全技能树简版：https://evilcos.me/security_skill_tree_basic/index.html
+* 漏洞众测平台：https://www.bugbank.cn/
 
 
 
