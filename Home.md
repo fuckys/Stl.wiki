@@ -14,6 +14,8 @@
 
 * 渗透大纲图：https://www.processon.com/view/583e8834e4b08e31357bb727
 * 学习路线参考：https://github.com/CHYbeta/Web-Security-Learning
+* 工具清单：https://github.com/shmilylty/awesome-hacking
+* 红日安全实验室：https://redbu1l.github.io/index.html
 
 
 
