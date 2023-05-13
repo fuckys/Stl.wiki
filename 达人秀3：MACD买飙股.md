@@ -2,7 +2,12 @@
 
 红绿柱转变只表达一个含义，趋势强度和它过去9天移动平均值发生了变化，也就是说趋势减弱了。但是并不等于趋势被改变了。如果以此为买卖点就是错的。
 
-DIFF=EMA12-EMA26，如果EMA12在EMA26上方，那DIFF就会在零轴上方。
+DIF=EMA12-EMA26，如果EMA12在EMA26上方，那DIF就会在零轴上方。
+
+MACD可以做短也可以做长，如果做短线的话，就是看柱子。
+
+![image](https://github.com/fuckys/stubud/assets/131638044/cd05e6a0-2af8-4e35-84f5-1bbaab1a6d78)
+
 
 * **误读一：以为出现MACD死叉就是卖点**
 ![image](https://github.com/fuckys/stubud/assets/131638044/2d9398c9-5fd2-4fe3-92ca-8e24c9f5a98b)
@@ -15,11 +20,3 @@ DIFF=EMA12-EMA26，如果EMA12在EMA26上方，那DIFF就会在零轴上方。
 
 
 
-
-
-
-
-
-
-
-![image](https://github.com/fuckys/stubud/assets/131638044/e78b2366-5663-4809-b925-31238a250fb7)
