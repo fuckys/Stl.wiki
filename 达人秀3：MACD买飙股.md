@@ -10,6 +10,9 @@
 
 ![image](https://github.com/fuckys/stubud/assets/131638044/e32caff1-d1fc-4d36-bc2c-3038d79ad32f)
 
+![image](https://github.com/fuckys/stubud/assets/131638044/e47789da-ec16-4832-8fca-69fe5c48cb71)
+
+
 
 
 * **误读一：以为出现MACD死叉就是卖点**
