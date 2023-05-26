@@ -13,16 +13,3 @@
 ![image](https://github.com/fuckys/stubud/assets/131638044/e47789da-ec16-4832-8fca-69fe5c48cb71)
 
 
-
-
-* **误读一：以为出现MACD死叉就是卖点**
-![image](https://github.com/fuckys/stubud/assets/131638044/2d9398c9-5fd2-4fe3-92ca-8e24c9f5a98b)
-
-* **误读二：MACD背离**  
-把两个不一样的强度去理解成这里趋势要转变  
-![image](https://github.com/fuckys/stubud/assets/131638044/18f7f628-9e6a-43df-8620-972d801049fd)
-![image](https://github.com/fuckys/stubud/assets/131638044/27e2e434-4f33-4ee9-85c7-e89bde4a5305)
-
-
-
-
