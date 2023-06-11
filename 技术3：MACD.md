@@ -13,3 +13,16 @@
 ![image](https://github.com/fuckys/stubud/assets/131638044/e47789da-ec16-4832-8fca-69fe5c48cb71)
 
 
+***
+
+* 波段背离
+
+![image](https://github.com/fuckys/Stl/assets/131638044/f2766920-6d40-4c3d-ab79-caf96d169e0c)
+
+![image](https://github.com/fuckys/Stl/assets/131638044/a2c276e5-c2ff-4076-9699-c65be687fd8a)
+
+* 趋势背离
+
+![image](https://github.com/fuckys/Stl/assets/131638044/3ae677cf-74b5-4fa3-8b8f-5d063e93fbbd)
+
+![image](https://github.com/fuckys/Stl/assets/131638044/7e7aa962-c5a3-47a5-aa9b-3690cff8d0fa)
